@@ -1,0 +1,16 @@
+*.bin
+*.mp4
+*.done
+*.zip
+.DS_Store
+__pycache__/
+node_modules/
+/flow
+/pack
+/Replay.html
+/Run*
+/_*.csv
+/Sensitivity-*.csv
+/In.csv
+/Out.csv
+/Vent*.csv
