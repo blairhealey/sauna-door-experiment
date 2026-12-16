@@ -4,6 +4,10 @@
 
 The simulated average temperature fell **6.77°F inward** and **6.70°F outward**. Refining the grid changed both estimates by more than half a degree. That makes a 0.07°F difference too small to call with confidence.
 
+**[Download the 30-second video · MP4, 408 MiB](https://github.com/blairhealey/sauna-door-experiment/releases/download/v1.0.0/Sauna-Experiment.mp4)** · [Download the interactive replay · HTML, 113 MiB](https://github.com/blairhealey/sauna-door-experiment/releases/download/v1.0.0/Replay.html)
+
+Open the downloaded replay in a desktop browser to explore both experiments without installing anything.
+
 ![Side-by-side 3D cutaways showing temperature-coloured airflow during the door experiment](preview.jpg)
 
 [Explore the results](Results.csv) · [Read the narration](Narration.txt) · [Inspect the solver](flow.cpp)
